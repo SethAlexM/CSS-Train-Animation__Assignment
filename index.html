@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Lab</title>
+<style>
+
+.sliding_train {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            top: 0;
+            background-image:url(train.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+            animation-duration: 3s;
+            animation-name: slide;
+            animation-iteration-count: infinite;
+            }
+
+@keyframes slide {
+from { left: 10%; top: 0%}
+10% { left: 15%; top: 0%}
+20% { left: 17%; top: 4%}
+30% {left: 19%; top: 12%}
+40% {left: 27%; top: 24%}
+50% {left: 32%; top: 31%;}
+60% {left: 34%; top: 38%;}
+70% {left: 35%; top: 47%; }
+94% {left: 55%; top: 84%;}
+to {left: 55%; top: 88% }
+}
+
+      
+.map {
+width: 100vw;
+height: 100vh;
+background-image:url(map.png);
+background-size: contain;
+background-repeat: no-repeat;
+position: absolute;
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="map">
+    <div class="sliding_train"></div>
+
+    </div>
+</body>
+</html>
